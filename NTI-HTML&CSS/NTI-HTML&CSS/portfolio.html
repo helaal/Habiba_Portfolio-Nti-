@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habiba Wael | Portfolio</title>
+    <link rel="stylesheet" href="./styles/portfolio.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="#home" class="brand">Habiba<span>Wael</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hire Me</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Hi, I'm <span>Habiba</span></h1>
+                <p class="subtitle">Software Engineering student passionate about Web, Security, Robotics, and AI.</p>
+                <div class="hero-actions">
+                    <a class="btn primary" href="#projects">View Projects</a>
+                    <a class="btn outline" href="#contact">Get in Touch</a>
+                </div>
+                <div class="quick-stats">
+                    <div class="stat"><span class="value">3.309</span><span class="label">GPA</span></div>
+                    <div class="stat"><span class="value">2022–26</span><span class="label">B.Sc. SE</span></div>
+                    <div class="stat"><span class="value">6+</span><span class="label">Projects</span></div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="shape"></div>
+                <img src="../../portfolio%20pic/bd0094c2-40fb-4191-89a9-0e7a1daa406e.jpg" alt="Habiba Wael portrait" class="avatar">
+            </div>
+        </section>
+
+        <section id="about" class="about section">
+            <h2 class="section-title">About Me</h2>
+            <p>
+                I am Habiba Wael Helmy Abd El Aal, a Software Engineering student at Galala University
+                in collaboration with Arizona State University. I enjoy building clean, user-centered web
+                experiences and exploring cybersecurity basics, robotics, and AI concepts.
+            </p>
+            <div class="highlights">
+                <div class="card">
+                    <div class="card-title">
+                        <span>Internship</span>
+                        <p>QNB Bank, Cairo – Data Analytics & Business Planning (Sep 2024)</p>
+                    </div>
+                    <div class="card-price">
+                        <span><del>—</del></span>
+                        <span>Analytics • Forecasting • Strategy</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-title">
+                        <span>Focus Areas</span>
+                        <p>Web Dev, Cybersecurity Basics, Robotics, AI Concepts</p>
+                    </div>
+                    <div class="card-price">
+                        <span><del>—</del></span>
+                        <span>Learning by Building</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="section">
+            <h2 class="section-title">Education</h2>
+            <table class="edu-table">
+                <thead>
+                    <tr>
+                        <th>Program</th>
+                        <th>Institution</th>
+                        <th>Location</th>
+                        <th>Years</th>
+                        <th>GPA</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>B.Sc. in Software Engineering</td>
+                        <td>Galala University & Arizona State University</td>
+                        <td>Egypt & USA</td>
+                        <td>2022 – 2026 (Expected)</td>
+                        <td>3.309</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="experience" class="section">
+            <h2 class="section-title">Experience</h2>
+            <ul class="timeline">
+                <li>
+                    <h3>Data Analytics & Business Planning Intern</h3>
+                    <p class="meta">QNB Bank, Cairo • Sep 2024</p>
+                    <p>Focused on analytics tools, business forecasting, and corporate strategies.</p>
+                </li>
+            </ul>
+        </section>
+
+        <section id="projects" class="section">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <h3>Secure Code Review Lab</h3>
+                    <p>Java & C • Applied SEI CERT and mitigated vulnerabilities.</p>
+                    <a class="btn small" href="https://github.com/helaal" target="_blank" rel="noopener">View Code</a>
+                </article>
+                <article class="project-card">
+                    <h3>Online Bookstore Website</h3>
+                    <p>HTML, CSS, MySQL • Implemented search and filter features.</p>
+                    <a class="btn small" href="https://github.com/helaal" target="_blank" rel="noopener">View Code</a>
+                </article>
+                <article class="project-card">
+                    <h3>AI Flashcard Generator</h3>
+                    <p>Python • NLP-based content summarization and flashcard creation.</p>
+                    <a class="btn small" href="https://github.com/helaal" target="_blank" rel="noopener">View Code</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills">
+                <ul class="skill-list">
+                    <li><strong>Languages:</strong> Java (advanced), Python, C++, C, HTML/CSS, JavaScript (basic), LISP, Prolog</li>
+                    <li><strong>Frameworks:</strong> Bootstrap, Laravel</li>
+                    <li><strong>Tools:</strong> GitHub, Visual Studio, Arduino IDE, MySQL</li>
+                </ul>
+            </div>
+            <div class="badges">
+                <span class="badge">Web Dev</span>
+                <span class="badge">Cybersecurity</span>
+                <span class="badge">Robotics</span>
+                <span class="badge">AI Concepts</span>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <h2 class="section-title">Contact</h2>
+            <div class="contact-grid">
+                <form class="contact-form" action="#" method="post" onsubmit="event.preventDefault(); alert('Thanks! I will get back to you.');">
+                    <label for="name">Name</label>
+                    <input id="name" type="text" name="name" placeholder="Your name" required>
+                    <label for="email">Email</label>
+                    <input id="email" type="email" name="email" placeholder="your@email.com" required>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="How can I help?"></textarea>
+                    <button type="submit" class="btn primary">Send</button>
+                </form>
+                <aside class="contact-info">
+                    <ul>
+                        <li><strong>Phone:</strong> <a href="tel:+201012672079">+20 101 267 2079</a></li>
+                        <li><strong>Email:</strong> <a href="mailto:helaal@asu.edu">helaal@asu.edu</a> · <a href="mailto:hwh10823@gu.edu.eg">hwh10823@gu.edu.eg</a></li>
+                        <li><strong>LinkedIn:</strong> <a target="_blank" rel="noopener" href="https://linkedin.com/in/habiba-wael-577568320">linkedin.com/in/habiba-wael-577568320</a></li>
+                        <li><strong>GitHub:</strong> <a target="_blank" rel="noopener" href="https://github.com/helaal">github.com/helaal</a></li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>© <span id="year"></span> Habiba Wael. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
+
